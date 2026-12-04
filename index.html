@@ -4,9 +4,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>REVISITNG CHOAS.</title>
+
+<title>REVISITNG CHOAS. — Our Little Archive</title>
+
+<meta name="description" content="Six people. Countless memories. A little archive of everything that made us, us.">
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap');
+
+:root {
+  --paper: #f4f1e9;
+  --ink: #292720;
+  --muted: #8b867a;
+  --line: #d9d4c9;
+  --accent: #a18c6c;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -16,153 +29,356 @@
 html { scroll-behavior: smooth; }
 
 body {
-  background: #f3f0e9;
-  color: #24231f;
-  font-family: Georgia, serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
 }
 
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button { font: inherit; }
+
 nav {
-  padding: 25px 8%;
+  height: 82px;
+  padding: 0 8%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid #d8d4cb;
+  border-bottom: 1px solid var(--line);
 }
 
-.logo {
-  font-size: 17px;
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 34px;
+  font-size: 10px;
   letter-spacing: 2px;
+  color: #716d64;
 }
 
-nav a {
-  color: #55534c;
-  text-decoration: none;
-  font-size: 13px;
-  margin-left: 22px;
-}
+.nav-links a:hover { color: var(--accent); }
 
 .hero {
-  min-height: 85vh;
-  padding: 100px 10%;
+  padding: 105px 9% 65px;
+  min-height: 690px;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-.tag {
-  font-family: Arial, sans-serif;
-  font-size: 11px;
+.eyebrow {
+  font-size: 10px;
   letter-spacing: 4px;
-  color: #858075;
-  margin-bottom: 30px;
+  color: var(--muted);
+  text-transform: uppercase;
 }
 
-h1 {
-  font-size: clamp(55px, 11vw, 130px);
-  font-weight: normal;
-  line-height: .95;
-  letter-spacing: -6px;
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(65px, 12vw, 155px);
+  letter-spacing: -7px;
+  line-height: .93;
+  margin-top: 40px;
 }
 
-.subtitle {
-  margin-top: 30px;
-  font-size: 17px;
-  color: #77736a;
+.hero h1 span {
+  color: var(--accent);
   font-style: italic;
 }
 
 .hero-bottom {
-  margin-top: 70px;
-  font-family: Arial, sans-serif;
-  font-size: 11px;
-  letter-spacing: 3px;
-  color: #898579;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: 65px;
+}
+
+.hero-bottom p {
+  max-width: 340px;
+  color: #777267;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.scroll-link {
+  font-size: 10px;
+  letter-spacing: 2px;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 8px;
+}
+
+.marquee {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 22px 0;
+  text-align: center;
+  color: var(--muted);
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-style: italic;
+  letter-spacing: 2px;
 }
 
 section {
-  padding: 100px 10%;
+  padding: 115px 9%;
 }
 
-.section-label {
-  font-family: Arial, sans-serif;
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 25px;
+  margin-bottom: 55px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(40px, 6vw, 68px);
+  font-weight: 400;
+  letter-spacing: -2px;
+  margin-top: 17px;
+}
+
+.section-number {
+  color: var(--muted);
   font-size: 11px;
-  letter-spacing: 4px;
-  color: #928c80;
+  letter-spacing: 2px;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.intro-big {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4.5vw, 57px);
+  line-height: 1.25;
+  font-weight: 400;
+}
+
+.intro-big em {
+  color: var(--accent);
+}
+
+.intro-side {
+  color: #777267;
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+.intro-side .small-label {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--accent);
   margin-bottom: 20px;
 }
 
-h2 {
-  font-size: 45px;
-  font-weight: normal;
-  margin-bottom: 25px;
+.people-section {
+  background: #eae6dc;
 }
 
-.intro {
-  max-width: 550px;
-  line-height: 1.9;
-  color: #716e65;
-  font-size: 16px;
-}
-
-.people {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 35px;
-  margin-top: 55px;
-}
-
-.person {
-  border-top: 1px solid #c9c4b9;
-  padding-top: 20px;
-  min-height: 110px;
-}
-
-.number {
-  font-family: Arial, sans-serif;
-  font-size: 11px;
-  color: #999386;
-}
-
-.person h3 {
-  font-size: 25px;
-  font-weight: normal;
+.people-intro {
+  color: #777267;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 420px;
   margin-top: 15px;
 }
 
-.memories {
-  background: #e9e5dc;
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 45px 30px;
 }
 
-.memory-note {
-  border: 1px solid #c9c4b9;
-  padding: 35px;
+.person {
+  border-top: 1px solid #c9c2b4;
+  padding-top: 22px;
+  transition: transform .3s ease;
+}
+
+.person:hover {
+  transform: translateY(-5px);
+}
+
+.person-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #928b7e;
+}
+
+.person h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 31px;
+  font-weight: 400;
+  margin-top: 30px;
+}
+
+.person p {
+  color: #8b867a;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.archive {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.archive .eyebrow { color: #aaa18f; }
+
+.archive-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.archive h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(45px, 7vw, 85px);
+  line-height: 1.08;
+}
+
+.archive h2 em {
+  color: #b8a487;
+}
+
+.archive-text {
+  color: #b7b1a5;
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+.archive-link {
+  display: inline-block;
   margin-top: 35px;
-  max-width: 650px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #b8a487;
+  font-size: 10px;
+  letter-spacing: 2px;
 }
 
-.memory-note p {
-  line-height: 1.9;
-  color: #77736a;
-  margin-top: 12px;
+.closing {
+  text-align: center;
+  padding: 140px 9%;
+}
+
+.closing h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 8vw, 100px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.closing h2 em {
+  color: var(--accent);
+}
+
+.closing p {
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
 }
 
 footer {
-  padding: 45px 10%;
-  text-align: center;
-  font-size: 12px;
+  border-top: 1px solid var(--line);
+  padding: 35px 9%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+  font-size: 10px;
   letter-spacing: 2px;
-  color: #888276;
-  border-top: 1px solid #d8d4cb;
 }
 
-@media(max-width:650px) {
-  nav { padding: 20px 6%; }
-  nav a { margin-left: 10px; font-size: 11px; }
-  .hero { padding: 80px 7%; }
-  h1 { letter-spacing: -3px; }
-  section { padding: 75px 7%; }
-  .people { grid-template-columns: repeat(2, 1fr); }
-  h2 { font-size: 36px; }
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media(max-width:700px) {
+  nav {
+    height: 70px;
+    padding: 0 6%;
+  }
+
+  .nav-links { gap: 13px; font-size: 9px; }
+  .brand { font-size: 17px; }
+
+  .hero {
+    min-height: 620px;
+    padding: 90px 7%;
+  }
+
+  .hero h1 {
+    font-size: clamp(65px, 14vw, 100px);
+    letter-spacing: -4px;
+  }
+
+  .hero-bottom {
+    align-items: start;
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  section { padding: 85px 7%; }
+
+  .intro-grid,
+  .archive-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .people-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 18px;
+  }
+
+  .person h3 { font-size: 24px; }
+
+  .section-head {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .closing { padding: 100px 7%; }
+
+  footer {
+    padding: 28px 7%;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
 }
 </style>
 </head>
@@ -170,108 +386,203 @@ footer {
 <body>
 
 <nav>
-  <div class="logo">R.C.</div>
-  <div>
+  <a href="#" class="brand">R.C.</a>
+
+  <div class="nav-links">
     <a href="#about">ABOUT</a>
-    <a href="#people">PEOPLE</a>
-    <a href="#memories">MEMORIES</a>
+    <a href="#people">THE SIX</a>
+    <a href="#archive">ARCHIVE</a>
   </div>
 </nav>
 
 <header class="hero">
-  <div class="tag">A COLLECTION OF PEOPLE & MOMENTS</div>
+  <div class="eyebrow">A PRIVATE LITTLE UNIVERSE · EST. 2026</div>
 
-  <h1>REVISITNG<br>CHOAS.</h1>
-
-  <p class="subtitle">
-    Six people. Countless memories. One story.
-  </p>
+  <h1>
+    REVISITNG<br>
+    <span>CHOAS.</span>
+  </h1>
 
   <div class="hero-bottom">
-    SCROLL TO REVISIT ↓
+    <p>
+      Six people. Countless memories.
+      A collection of moments that deserve
+      to exist beyond the passing of time.
+    </p>
+
+    <a href="#about" class="scroll-link">
+      DISCOVER OUR WORLD ↓
+    </a>
   </div>
 </header>
 
+<div class="marquee">
+  Some chapters deserve to be revisited.
+</div>
+
 <section id="about">
-  <div class="section-label">01 — THE BEGINNING</div>
-  <h2>Some things stay.</h2>
+  <div class="section-head reveal">
+    <div>
+      <div class="eyebrow">01 — THE STORY</div>
+      <h2 class="section-title">A little about us.</h2>
+    </div>
+    <div class="section-number">SIX SOULS / ONE STORY</div>
+  </div>
 
-  <p class="intro">
-    Somewhere between ordinary days, random conversations,
-    unexpected laughter and countless little moments,
-    we became a story worth remembering.
+  <div class="intro-grid reveal">
+    <div class="intro-big">
+      We didn't plan to create
+      <em>memories.</em><br>
+      We just lived them.
+    </div>
 
-    This isn't about perfect memories.
-    It's about us, exactly as we are.
-  </p>
+    <div class="intro-side">
+      <span class="small-label">THE IDEA BEHIND R.C.</span>
+      Somewhere between ordinary days,
+      unexpected conversations, silly jokes
+      and moments we never planned,
+      something worth remembering happened.
+
+      This is our little place to return to it.
+    </div>
+  </div>
 </section>
 
-<section id="people">
-  <div class="section-label">02 — THE PEOPLE</div>
-  <h2>Six individuals.</h2>
+<section class="people-section" id="people">
+  <div class="section-head reveal">
+    <div>
+      <div class="eyebrow">02 — THE PEOPLE</div>
+      <h2 class="section-title">Meet the six.</h2>
+      <p class="people-intro">
+        Six different worlds, somehow finding
+        themselves in the same story.
+      </p>
+    </div>
+    <div class="section-number">01 — 06</div>
+  </div>
 
-  <p class="intro">
-    Different personalities, different stories,
-    somehow part of the same little universe.
-  </p>
+  <div class="people-grid">
 
-  <div class="people">
-
-    <div class="person">
-      <div class="number">01 / THE FIRST</div>
+    <a href="#archive" class="person reveal">
+      <div class="person-top">
+        <span>01 / PERSON</span>
+        <span>01</span>
+      </div>
       <h3>Person One</h3>
-    </div>
+      <p>A story waiting to be told.</p>
+    </a>
 
-    <div class="person">
-      <div class="number">02 / THE SECOND</div>
+    <a href="#archive" class="person reveal">
+      <div class="person-top">
+        <span>02 / PERSON</span>
+        <span>02</span>
+      </div>
       <h3>Person Two</h3>
-    </div>
+      <p>A story waiting to be told.</p>
+    </a>
 
-    <div class="person">
-      <div class="number">03 / THE THIRD</div>
+    <a href="#archive" class="person reveal">
+      <div class="person-top">
+        <span>03 / PERSON</span>
+        <span>03</span>
+      </div>
       <h3>Person Three</h3>
-    </div>
+      <p>A story waiting to be told.</p>
+    </a>
 
-    <div class="person">
-      <div class="number">04 / THE FOURTH</div>
+    <a href="#archive" class="person reveal">
+      <div class="person-top">
+        <span>04 / PERSON</span>
+        <span>04</span>
+      </div>
       <h3>Person Four</h3>
-    </div>
+      <p>A story waiting to be told.</p>
+    </a>
 
-    <div class="person">
-      <div class="number">05 / THE FIFTH</div>
+    <a href="#archive" class="person reveal">
+      <div class="person-top">
+        <span>05 / PERSON</span>
+        <span>05</span>
+      </div>
       <h3>Person Five</h3>
-    </div>
+      <p>A story waiting to be told.</p>
+    </a>
 
-    <div class="person">
-      <div class="number">06 / THE SIXTH</div>
+    <a href="#archive" class="person reveal">
+      <div class="person-top">
+        <span>06 / PERSON</span>
+        <span>06</span>
+      </div>
       <h3>Person Six</h3>
-    </div>
+      <p>A story waiting to be told.</p>
+    </a>
 
   </div>
 </section>
 
-<section class="memories" id="memories">
-  <div class="section-label">03 — THE ARCHIVE</div>
-  <h2>Remember when?</h2>
+<section class="archive" id="archive">
+  <div class="archive-content reveal">
+    <div>
+      <div class="eyebrow">03 — THE ARCHIVE</div>
+      <h2>
+        Moments<br>
+        turn into<br>
+        <em>memories.</em>
+      </h2>
+    </div>
 
-  <p class="intro">
-    The photographs, the conversations,
-    the days we didn't know would become memories.
-  </p>
+    <div class="archive-text">
+      The photographs, the birthdays,
+      the unexpected days, the conversations
+      that went on longer than planned.
 
-  <div class="memory-note">
-    <div class="section-label">A NOTE TO THE FUTURE</div>
-    <h2>We'll come back here.</h2>
-    <p>
-      Maybe years later, we'll open this page
-      and remember how everything once was.
-    </p>
+      <br><br>
+
+      Everything that made this little
+      chapter what it is.
+
+      <br>
+
+      <a href="#people" class="archive-link">
+        EXPLORE OUR PEOPLE →
+      </a>
+    </div>
   </div>
+</section>
+
+<section class="closing reveal">
+  <div class="eyebrow">04 — UNTIL WE RETURN</div>
+
+  <h2>
+    We were here.<br>
+    <em>We mattered.</em>
+  </h2>
+
+  <p>
+    And somewhere in these little moments,<br>
+    a part of us will always remain.
+  </p>
 </section>
 
 <footer>
-  REVISITNG CHOAS. · MADE OF MEMORIES.
+  <span>REVISITNG CHOAS.</span>
+  <span>MADE OF MEMORIES · 2026</span>
 </footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(element => {
+  observer.observe(element);
+});
+</script>
 
 </body>
 </html>
