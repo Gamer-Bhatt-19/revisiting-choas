@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REVISITNG CHOAS.</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #f3f0e9;
+  color: #24231f;
+  font-family: Georgia, serif;
+}
+
+nav {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #d8d4cb;
+}
+
+.logo {
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: #55534c;
+  text-decoration: none;
+  font-size: 13px;
+  margin-left: 22px;
+}
+
+.hero {
+  min-height: 85vh;
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tag {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #858075;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: clamp(55px, 11vw, 130px);
+  font-weight: normal;
+  line-height: .95;
+  letter-spacing: -6px;
+}
+
+.subtitle {
+  margin-top: 30px;
+  font-size: 17px;
+  color: #77736a;
+  font-style: italic;
+}
+
+.hero-bottom {
+  margin-top: 70px;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #898579;
+}
+
+section {
+  padding: 100px 10%;
+}
+
+.section-label {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #928c80;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 45px;
+  font-weight: normal;
+  margin-bottom: 25px;
+}
+
+.intro {
+  max-width: 550px;
+  line-height: 1.9;
+  color: #716e65;
+  font-size: 16px;
+}
+
+.people {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 55px;
+}
+
+.person {
+  border-top: 1px solid #c9c4b9;
+  padding-top: 20px;
+  min-height: 110px;
+}
+
+.number {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: #999386;
+}
+
+.person h3 {
+  font-size: 25px;
+  font-weight: normal;
+  margin-top: 15px;
+}
+
+.memories {
+  background: #e9e5dc;
+}
+
+.memory-note {
+  border: 1px solid #c9c4b9;
+  padding: 35px;
+  margin-top: 35px;
+  max-width: 650px;
+}
+
+.memory-note p {
+  line-height: 1.9;
+  color: #77736a;
+  margin-top: 12px;
+}
+
+footer {
+  padding: 45px 10%;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #888276;
+  border-top: 1px solid #d8d4cb;
+}
+
+@media(max-width:650px) {
+  nav { padding: 20px 6%; }
+  nav a { margin-left: 10px; font-size: 11px; }
+  .hero { padding: 80px 7%; }
+  h1 { letter-spacing: -3px; }
+  section { padding: 75px 7%; }
+  .people { grid-template-columns: repeat(2, 1fr); }
+  h2 { font-size: 36px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">R.C.</div>
+  <div>
+    <a href="#about">ABOUT</a>
+    <a href="#people">PEOPLE</a>
+    <a href="#memories">MEMORIES</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="tag">A COLLECTION OF PEOPLE & MOMENTS</div>
+
+  <h1>REVISITNG<br>CHOAS.</h1>
+
+  <p class="subtitle">
+    Six people. Countless memories. One story.
+  </p>
+
+  <div class="hero-bottom">
+    SCROLL TO REVISIT ↓
+  </div>
+</header>
+
+<section id="about">
+  <div class="section-label">01 — THE BEGINNING</div>
+  <h2>Some things stay.</h2>
+
+  <p class="intro">
+    Somewhere between ordinary days, random conversations,
+    unexpected laughter and countless little moments,
+    we became a story worth remembering.
+
+    This isn't about perfect memories.
+    It's about us, exactly as we are.
+  </p>
+</section>
+
+<section id="people">
+  <div class="section-label">02 — THE PEOPLE</div>
+  <h2>Six individuals.</h2>
+
+  <p class="intro">
+    Different personalities, different stories,
+    somehow part of the same little universe.
+  </p>
+
+  <div class="people">
+
+    <div class="person">
+      <div class="number">01 / THE FIRST</div>
+      <h3>Person One</h3>
+    </div>
+
+    <div class="person">
+      <div class="number">02 / THE SECOND</div>
+      <h3>Person Two</h3>
+    </div>
+
+    <div class="person">
+      <div class="number">03 / THE THIRD</div>
+      <h3>Person Three</h3>
+    </div>
+
+    <div class="person">
+      <div class="number">04 / THE FOURTH</div>
+      <h3>Person Four</h3>
+    </div>
+
+    <div class="person">
+      <div class="number">05 / THE FIFTH</div>
+      <h3>Person Five</h3>
+    </div>
+
+    <div class="person">
+      <div class="number">06 / THE SIXTH</div>
+      <h3>Person Six</h3>
+    </div>
+
+  </div>
+</section>
+
+<section class="memories" id="memories">
+  <div class="section-label">03 — THE ARCHIVE</div>
+  <h2>Remember when?</h2>
+
+  <p class="intro">
+    The photographs, the conversations,
+    the days we didn't know would become memories.
+  </p>
+
+  <div class="memory-note">
+    <div class="section-label">A NOTE TO THE FUTURE</div>
+    <h2>We'll come back here.</h2>
+    <p>
+      Maybe years later, we'll open this page
+      and remember how everything once was.
+    </p>
+  </div>
+</section>
+
+<footer>
+  REVISITNG CHOAS. · MADE OF MEMORIES.
+</footer>
+
+</body>
+</html>
